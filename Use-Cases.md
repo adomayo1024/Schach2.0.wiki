@@ -25,7 +25,7 @@
    1. Das System zeigt das laufenden Spiel an
    2. Der Benutzer klickt auf "Spiel beenden" 
    3. Das System beendet das Spiel
-   4. Das System zeigt das Hauptmenü an [(Main-Menu)](https://github.com/user-attachments/assets/96d4d6cf-082f-45fe-9874-4ceb9b34aea8)
+   4. Das System zeigt das Hauptmenü an [(Main-Menu)](https://github.com/adomayo1024/Schach2.0/blob/43933663ab15d827659fb3aabe6fd82c6270adc9/docs/png/Schach-Main-Menue.png)
 - UserStories: US-2
 
 ---
@@ -42,7 +42,7 @@
    2. Der Benutzer klickt auf "Spiel speichern" 
    3. Das System speichert das Spiel
    4. Das System beendet das Spiel
-   5. Das System zeigt das Hauptmenü an [(Main-Menu)(https://github.com/user-attachments/assets/96d4d6cf-082f-45fe-9874-4ceb9b34aea8)
+   5. Das System zeigt das Hauptmenü an [(Main-Menu)(https://github.com/adomayo1024/Schach2.0/blob/43933663ab15d827659fb3aabe6fd82c6270adc9/docs/png/Schach-Main-Menue.png)
 - UserStories: US-3, US-2
 
 ---
@@ -55,7 +55,7 @@
 - Vorbedingung: Ein Spiel wurde vorher gespeichert
 - Nachbedingung: Der Benutzer befindet sich im Spiel an der stelle wo es gespeichert wurde
 - Erfolgsszenario: 
-   1. Das System zeigt das Hauptmenü an [Main-Menu](https://github.com/user-attachments/assets/96d4d6cf-082f-45fe-9874-4ceb9b34aea8)
+   1. Das System zeigt das Hauptmenü an [Main-Menu](https://github.com/adomayo1024/Schach2.0/blob/43933663ab15d827659fb3aabe6fd82c6270adc9/docs/png/Schach-Main-Menue.png)
    2. Der Benutzer klickt auf spiel laden
    3. Das System zeigt alle gespeicherten Spiele an
    4. Der Benutzer klickt auf eines der Spiele
@@ -71,7 +71,7 @@
 - Ablauf:
   1. Das System zeigt eine Nachricht an das es keine gespeicherten Spiele gibt
   2. Der Benutzer klickt auf den zurück Button
-  3. Das System zeigt das Hauptmenü an [(Main-Menu]()
+  3. Das System zeigt das Hauptmenü an [(Main-Menu](https://github.com/adomayo1024/Schach2.0/blob/43933663ab15d827659fb3aabe6fd82c6270adc9/docs/png/Schach-Main-Menue.png)
 ---
 
 # UC-5
