@@ -15,6 +15,9 @@ Ich kann als Benutzer ein spiel starten, um gegen einen anderen Spieler zu spiel
 Ich kann als Benutzer ein laufendes Schach spiel beenden, um nicht das Spiel zu spielen und um z.B. ein neues zu starten.
 
 ### Akzeptanzkriterien
+1. 
+
+### Akzeptanzkriterien
 
 1. Nachdem beenden befindet man sich im Menü
 2. Das spiel wurde nicht gespeichert
