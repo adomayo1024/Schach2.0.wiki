@@ -26,6 +26,6 @@
    2. Der Benutzer klickt auf Spiel beenden Button
    3. Das System beendet das Spiel
    4. Das System zeigt das Hauptmenü an [(Main-Menu)](https://github.com/user-attachments/assets/96d4d6cf-082f-45fe-9874-4ceb9b34aea8)
-- UserStories: 
+- UserStories: US-2, US-1
 
-# UC-
+# UC-3 
