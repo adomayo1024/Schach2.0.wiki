@@ -6,7 +6,7 @@
 - Vorbedingung: Der Benutzer befindet sich im Menü
 - Nachbedingung: Der Benutzer befindet sich am Anfang eines Schach Spiels
 - Erfolgsszenario:
-   1. Das System zeigt Hauptmenü an [(Main-Menu)](docs/png/Schach-Main-Menue.png)
+   1. Das System zeigt Hauptmenü an [(Main-Menu)](https://github.com/adomayo1024/Schach2.0/blob/43933663ab15d827659fb3aabe6fd82c6270adc9/docs/png/Schach-Main-Menue.png)
    2. Der Benutzer klickt auf Spiel starten
    3. Das System startet ein Schachspiel
    4. Das System zeigt das Schachbrett mit der Startposition an []()
