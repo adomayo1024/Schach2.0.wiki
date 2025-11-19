@@ -9,7 +9,7 @@
    1. Das System zeigt Hauptmenü an [(Main-Menu)](https://github.com/user-attachments/assets/96d4d6cf-082f-45fe-9874-4ceb9b34aea8)
    2. Der Benutzer klickt auf Spiel starten
    3. Das System startet ein Schachspiel
-   4. Das System zeigt das Schachbrett mit der Startposition an ![]()
+   4. Das System zeigt das Schachbrett mit der Startposition an []()
 - UserStories: US-1
 
 ---
@@ -25,4 +25,7 @@
    1. Das System zeigt das laufenden Spiel an
    2. Der Benutzer klickt auf Spiel beenden Button
    3. Das System beendet das Spiel
-   4. Das System zeigt das Hauptmenü an ![]()
+   4. Das System zeigt das Hauptmenü an [(Main-Menu)](https://github.com/user-attachments/assets/96d4d6cf-082f-45fe-9874-4ceb9b34aea8)
+- UserStories: 
+
+# UC-
