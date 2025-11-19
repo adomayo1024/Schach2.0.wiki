@@ -84,3 +84,9 @@ Als Benutzer kann ich ein Spiel aufgeben, um das Spiel direkt zu beenden.
 2. Der andere hat damit automatisch gewonnen 
 3. Man landet danach im Menü
 
+---
+
+## US-10 Gespeicherte Spiel löschen
+
+Als Benutzer kann ich ein gespeichertes Spiel löschen, um es nicht mehr laden zu können, weil ich es nicht mehr weiterspielen will.
+
