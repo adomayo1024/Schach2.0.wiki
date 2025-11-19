@@ -9,5 +9,20 @@
    1. Das System zeigt Hauptmenü an
    2. Der Benutzer klickt auf Spiel starten
    3. Das System startet ein Schachspiel
-   4. Das System zeigt das Schachbrett mit der Startposition an ()
+   4. Das System zeigt das Schachbrett mit der Startposition an ![]()
 - UserStories: US-1
+
+---
+
+# UC-2
+- Titel: Spiel beenden
+- Akteure: Benutzer, System
+- Ziel: Ein laufenden Spiel zu beenden um nicht mehr weiter zu spielen
+- Auslöser: Beenden Button klicken
+- Vorbedingung: Ein Spiel muss laufen als UC-1 muss passiert sein
+- Nachbedingung: Der Benutzer befindet sich im Haputmenü
+- Erfolgsszenario:
+   1. Das System zeigt das laufenden Spiel an
+   2. Der Benutzer klickt auf Spiel beenden Button
+   3. Das System beendet das Spiel
+   4. Das System zeigt das Hauptmenü an ![]()
